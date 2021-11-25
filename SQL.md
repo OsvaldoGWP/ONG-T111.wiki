@@ -4,3 +4,10 @@
 * Tutoriales de postgresql -> [Ver](https://www.postgresqltutorial.com/)
 
 * columna id generador -> [ver](https://www.postgresqltutorial.com/postgresql-identity-column/)
+
+campos para auditoria:Ç
+
+created_date             timestamptz(0) NOT NULL DEFAULT NOW(),
+    created_by               varchar(100) NULL,
+    modified_date            timestamptz(0) NULL,
+    modified_by              varchar(100) NULL,
