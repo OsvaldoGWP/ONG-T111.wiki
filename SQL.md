@@ -3,3 +3,4 @@
 
 * Tutoriales de postgresql -> [Ver](https://www.postgresqltutorial.com/)
 
+* columna id generador -> [ver](https://www.postgresqltutorial.com/postgresql-identity-column/)
