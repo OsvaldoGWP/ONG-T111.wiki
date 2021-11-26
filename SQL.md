@@ -8,12 +8,10 @@
 campos para auditoria:Ç
 
 created_date             timestamptz(0) NOT NULL DEFAULT NOW(),
-    created_by               varchar(100) NULL,
-    modified_date            timestamptz(0) NULL,
-    modified_by              varchar(100) NULL,
+created_by               varchar(100) NULL,
+modified_date            timestamptz(0) NULL,
+modified_by              varchar(100) NULL,
 deleted                  bool         NOT NULL DEFAULT FALSE,
-
-
 
 Nombres de script
 
