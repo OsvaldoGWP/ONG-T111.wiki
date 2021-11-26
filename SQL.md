@@ -12,3 +12,9 @@ created_date             timestamptz(0) NOT NULL DEFAULT NOW(),
     modified_date            timestamptz(0) NULL,
     modified_by              varchar(100) NULL,
 deleted                  bool         NOT NULL DEFAULT FALSE,
+
+
+
+Nombres de script
+
+V0.1__user.sql
